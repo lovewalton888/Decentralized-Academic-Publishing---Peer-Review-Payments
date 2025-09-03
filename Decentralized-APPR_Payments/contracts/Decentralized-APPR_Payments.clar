@@ -217,7 +217,6 @@
     (ok true)
   )
 )
-
 ;; Submit a review
 (define-public (submit-review 
   (paper-id uint)
