@@ -343,7 +343,6 @@
 )
 
 ;; Private functions
-
 ;; Finalize the review process and determine paper status
 (define-private (finalize-review-process (paper-id uint))
   (let 
