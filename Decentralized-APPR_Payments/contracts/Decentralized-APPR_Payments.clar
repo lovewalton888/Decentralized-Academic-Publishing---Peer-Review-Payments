@@ -371,7 +371,6 @@
     )
   )
 )
-
 ;; Update author profile
 (define-private (update-author-profile (author principal) (paper-accepted uint))
   (let 
