@@ -425,7 +425,6 @@
     (ok true)
   )
 )
-
 ;; Update review reward (owner only)
 (define-public (set-review-reward (new-reward uint))
   (begin
