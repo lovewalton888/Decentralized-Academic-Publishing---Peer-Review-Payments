@@ -444,7 +444,6 @@
     (ok true)
   )
 )
-
 ;; Emergency withdrawal (owner only)
 (define-public (emergency-withdraw (amount uint))
   (begin
