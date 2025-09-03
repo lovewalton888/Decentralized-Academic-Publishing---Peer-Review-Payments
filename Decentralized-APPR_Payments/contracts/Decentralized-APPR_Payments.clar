@@ -452,7 +452,6 @@
     (ok true)
   )
 )
-
 ;; Batch assign multiple reviewers
 (define-public (batch-assign-reviewers 
   (paper-id uint) 
