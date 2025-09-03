@@ -310,7 +310,6 @@
     )
   )
 )
-
 ;; Claim review reward
 (define-public (claim-review-reward (review-id uint))
   (let 
