@@ -394,7 +394,6 @@
     )
   )
 )
-
 ;; Update reviewer profile
 (define-private (update-reviewer-profile (reviewer principal))
   (let 
