@@ -190,7 +190,6 @@
     (ok paper-id)
   )
 )
-
 ;; Assign reviewer to a paper
 (define-public (assign-reviewer (paper-id uint) (reviewer principal) (current-timestamp uint))
   (let 
